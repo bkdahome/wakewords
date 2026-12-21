@@ -2,9 +2,8 @@
   "type": "micro",
   "wake_word": "Hey Alfred",
   "author": "Paps",
-  "website": "",
-  "model": "hey_alfred.tflite",
-  "trained_languages": ["en"],
+  "model": "https://raw.githubusercontent.com/bkdahome/wakewords/refs/heads/main/hey_alfred.tflite",
+  "trained_languages": ["de"],
   "version": 2,
   "micro": {
     "probability_cutoff": 0.97,
